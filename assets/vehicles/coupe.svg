@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#050505"/><stop offset="1" stop-color="#2b2b2b"/></linearGradient></defs>
+<rect width="1200" height="760" fill="url(#g)"/>
+<ellipse cx="620" cy="360" rx="450" ry="260" fill="#444" opacity=".15"/>
+<path d="M230 430L310 340Q345 270 450 245L700 235Q800 245 875 325L960 385Q990 395 1000 445L990 505H220L205 465Z" fill="#0d0d0d" stroke="#666" stroke-width="5"/>
+<path d="M370 335Q430 278 510 270H690Q755 280 815 335Z" fill="#5e5e5e"/>
+<path d="M403 324Q447 290 515 284H585V324Z" fill="#a5a5a5"/>
+<path d="M603 284H684Q736 290 778 324H603Z" fill="#858585"/>
+<circle cx="370" cy="505" r="78" fill="#050505" stroke="#888" stroke-width="12"/><circle cx="370" cy="505" r="28" fill="#777"/>
+<circle cx="840" cy="505" r="78" fill="#050505" stroke="#888" stroke-width="12"/><circle cx="840" cy="505" r="28" fill="#777"/>
+<text x="70" y="650" font-family="Arial" font-size="44" font-weight="700" fill="#fff">Velocity C</text>
+<text x="72" y="695" font-family="Arial" font-size="15" font-weight="700" letter-spacing="4" fill="#aaa">COUPE · DRAYTOLLP AUTOMOTIVE</text>
+</svg>
